@@ -7,7 +7,7 @@ Detect when production data distributions shift away from the training baseline 
 A batch fraud detection pipeline where:
 1. A model is trained on historical transaction data
 2. Batch predictions are logged via Hopsworks feature logging
-3. Drift detection compares logged production data against the training baseline
+3. Drift detection compares logged prediction data against the training baseline
 4. A scheduled Hopsworks Job runs drift detection daily and alerts on significant drift
 
 ## Prerequisites
